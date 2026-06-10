@@ -1,0 +1,192 @@
+# yak-futures — main .gitignore
+# last updated god knows when, probably 3am in october
+# Boldbaatar if you commit another .env I will personally fly to Ulaanbaatar
+
+# ========================
+# the seventeen .env files
+# (не удаляй — мне нужно разобраться какой из них прод)
+# ========================
+.env
+.env.*
+.env.local
+.env.production
+.env.prod
+.env.prod.local
+.env.prod.backup
+.env.prod.backup2
+.env.prod.FINAL
+.env.prod.FINAL_v2
+.env.prod.FINAL_ACTUAL
+.env.prod.real
+.env.prod.real_this_time
+.env.staging
+.env.staging.local
+.env.dev
+.env.development
+env.txt
+env_backup.txt
+secrets.txt
+secrets_DO_NOT_COMMIT.txt
+# ^ someone committed this anyway. you know who you are.
+
+# keys I keep accidentally leaving in
+api_keys.json
+keys.json
+config.local.json
+credentials.json
+service_account.json
+firebase_adminsdk*.json
+
+# ========================
+# python garbage
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+venv_old/
+venv_backup/
+venv_test/
+# TODO: figure out which venv is the real one. blocked since february.
+.venv/
+env/
+env_old/
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# ========================
+# node / frontend junk
+# 이거 왜 이렇게 큰지 모르겠어
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
+.yarn/
+!.yarn/patches
+!.yarn/releases
+dist/
+out/
+.next/
+.nuxt/
+.cache/
+*.tgz
+
+# ========================
+# database
+# ========================
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+dump.sql
+prod_dump.sql
+prod_dump_*.sql
+# JIRA-3341 — Narantsetseg said not to commit these. noted. again.
+backups/
+db_backups/
+
+# ========================
+# build artifacts / compiled
+# ========================
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+target/
+bin/
+obj/
+*.class
+*.jar
+*.war
+
+# ========================
+# IDE droppings
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+.AppleDouble
+.LSOverride
+
+# ========================
+# logs — всё что угодно, только не логи в репо
+# ========================
+logs/
+*.log
+*.log.*
+log/
+nohup.out
+celerybeat-schedule
+celerybeat.pid
+
+# ========================
+# testing artifacts
+# ========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+test-results/
+junit.xml
+# TODO: ask Dmitri why the test suite passes locally but not in CI
+# this has been open since CR-2291 and I give up
+
+# ========================
+# deployment / infra
+# ========================
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
+*.tfvars
+# не трогай — Enkhbayar разберётся с этим на следующей неделе (с декабря)
+kubeconfig
+kubeconfig.*
+.kube/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ========================
+# misc project-specific stuff
+# ========================
+fiber_prices_local/
+raw_data/
+sample_data/private/
+market_snapshots/
+*.csv.gz
+yak_data_*.json
+simulation_output/
+backtests/private/
+# legacy exchange adapter — do not remove, Sarnai is still using this somehow
+old_adapter/
+# ^ это правда? кто-нибудь проверьте
+
+# my laptop specifically
+.local_dev_notes.txt
+scratch.py
+scratch*.py
+temp_*.py
+wip_*.js
+TODO_personal.md
+# нет я не буду это объяснять
